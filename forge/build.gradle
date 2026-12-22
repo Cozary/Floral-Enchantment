@@ -53,6 +53,14 @@ dependencies {
     implementation minecraft.dependency("net.minecraftforge:forge:${minecraft_version}-${forge_version}")
 }
 
+tasks.named('compileJava', JavaCompile) {
+    exclude('**/compat/FloralenchJeiPlugin.java')
+}
+
+tasks.named('javadoc', Javadoc).configure {
+    exclude('**/compat/FloralenchJeiPlugin.java')
+}
+
 sourceSets.each {
     def dir = layout.buildDirectory.dir("sourcesSets/$it.name")
     it.output.resourcesDir = dir
