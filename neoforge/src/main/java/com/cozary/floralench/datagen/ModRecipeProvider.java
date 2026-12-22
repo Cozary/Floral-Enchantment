@@ -67,7 +67,7 @@ public class ModRecipeProvider extends RecipeProvider {
             new FloralEntry(ModItems.PITCHER_PLANT_BUSH_ITEM.get(), Items.PITCHER_PLANT),
             new FloralEntry(ModItems.CHORUS_FLOWER_BUSH_ITEM.get(), Items.CHORUS_FLOWER),
             new FloralEntry(ModItems.AZALEA_BUSH_ITEM.get(), Items.AZALEA),
-            new FloralEntry(ModItems.PINK_PETALS_BUSH_ITEM.get(), Items.PINK_TULIP),
+            new FloralEntry(ModItems.PINK_PETALS_BUSH_ITEM.get(), Items.PINK_PETALS),
             new FloralEntry(ModItems.SPORE_BLOSSOM_BUSH_ITEM.get(), Items.SPORE_BLOSSOM),
             new FloralEntry(ModItems.OPEN_EYEBLOSSOM_BUSH_ITEM.get(), Items.OPEN_EYEBLOSSOM),
             new FloralEntry(ModItems.CLOSED_EYEBLOSSOM_BUSH_ITEM.get(), Items.CLOSED_EYEBLOSSOM),
@@ -184,7 +184,7 @@ public class ModRecipeProvider extends RecipeProvider {
         for (FloralEntry entry : MOSSY_STONE_BRICKS.get()) {
             shapeless(RecipeCategory.DECORATIONS, entry.item)
                     .requires(entry.flower)
-                    .requires(Items.COBBLESTONE)
+                    .requires(Items.STONE_BRICKS)
                     .unlockedBy("has_floral_vine", has(entry.flower))
                     .save(output);
         }

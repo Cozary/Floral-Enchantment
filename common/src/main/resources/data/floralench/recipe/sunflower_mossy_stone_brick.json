@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     "floralench:sunflower_vine",
-    "minecraft:cobblestone"
+    "minecraft:stone_bricks"
   ],
   "result": {
     "id": "floralench:sunflower_mossy_stone_brick"

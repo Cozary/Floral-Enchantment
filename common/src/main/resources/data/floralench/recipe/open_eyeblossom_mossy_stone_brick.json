@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     "floralench:open_eyeblossom_vine",
-    "minecraft:cobblestone"
+    "minecraft:stone_bricks"
   ],
   "result": {
     "id": "floralench:open_eyeblossom_mossy_stone_brick"
