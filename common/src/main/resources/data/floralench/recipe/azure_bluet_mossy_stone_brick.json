@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     "floralench:azure_bluet_vine",
-    "minecraft:cobblestone"
+    "minecraft:stone_bricks"
   ],
   "result": {
     "id": "floralench:azure_bluet_mossy_stone_brick"

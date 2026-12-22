@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     "floralench:wildflowers_vine",
-    "minecraft:cobblestone"
+    "minecraft:stone_bricks"
   ],
   "result": {
     "id": "floralench:wildflowers_mossy_stone_brick"

@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     "floralench:allium_vine",
-    "minecraft:cobblestone"
+    "minecraft:stone_bricks"
   ],
   "result": {
     "id": "floralench:allium_mossy_stone_brick"

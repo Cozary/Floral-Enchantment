@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     "floralench:white_tulip_vine",
-    "minecraft:cobblestone"
+    "minecraft:stone_bricks"
   ],
   "result": {
     "id": "floralench:white_tulip_mossy_stone_brick"
