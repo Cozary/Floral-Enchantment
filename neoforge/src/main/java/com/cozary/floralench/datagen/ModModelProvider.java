@@ -1,6 +1,5 @@
 package com.cozary.floralench.datagen;
 
-import com.cozary.floralench.FloralEnchantment;
 import com.cozary.floralench.init.ModBlocks;
 import com.cozary.floralench.init.ModItems;
 import com.mojang.math.Quadrant;
