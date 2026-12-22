@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "key": {
     "m": "minecraft:vine",
-    "x": "minecraft:pink_tulip"
+    "x": "minecraft:pink_petals"
   },
   "pattern": [
     "mmm",
