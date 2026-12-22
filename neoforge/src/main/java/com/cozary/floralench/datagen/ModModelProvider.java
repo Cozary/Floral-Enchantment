@@ -31,7 +31,7 @@ import static net.minecraft.client.data.models.BlockModelGenerators.plainVariant
 public class ModModelProvider extends ModelProvider {
 
     public ModModelProvider(PackOutput output) {
-        super(output, FloralEnchantment.MOD_ID);
+        super(output);
     }
 
     @Override

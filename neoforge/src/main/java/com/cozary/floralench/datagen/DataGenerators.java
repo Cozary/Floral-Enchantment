@@ -12,13 +12,13 @@ import net.neoforged.neoforge.data.event.GatherDataRegistryEntriesEvent;
 public class DataGenerators {
     @SubscribeEvent
     public static void gatherClientData(GatherDataEvent.Client event) {
-        event.createProvider(ModModelProvider::new);
-        event.createProvider(EquipmentInfoProvider::new);
+        event.addProvider(ModModelProvider::new);
+        event.addProvider(EquipmentInfoProvider::new);
     }
 
     @SubscribeEvent
     public static void gatherServerData(GatherDataEvent.Server event) {
-        event.createProvider(ModBlockTagProvider::new);
+        event.addProvider(ModBlockTagProvider::new);
     }
 
     @SubscribeEvent

@@ -1,6 +1,5 @@
 package com.cozary.floralench.datagen;
 
-import com.cozary.floralench.FloralEnchantment;
 import com.cozary.floralench.init.ModBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -15,7 +14,7 @@ import java.util.concurrent.CompletableFuture;
 
 public class ModBlockTagProvider extends BlockTagsProvider {
     public ModBlockTagProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(packOutput, lookupProvider, FloralEnchantment.MOD_ID);
+        super(packOutput, lookupProvider);
     }
 
     @Override

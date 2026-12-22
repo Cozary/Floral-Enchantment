@@ -19,7 +19,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ShearsItem;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.VineBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -42,7 +42,7 @@ public class VineBaseBlock extends VineBlock {
                 .noCollision()
                 .randomTicks()
                 .strength(0.2F)
-                .sound(SoundType.VINE)
+                .sound(BlockSoundSets.VINE)
                 .mapColor(MapColor.PLANT)
                 .replaceable()
                 .ignitedByLava()

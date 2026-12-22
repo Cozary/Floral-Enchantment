@@ -20,7 +20,7 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.SweetBerryBushBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
@@ -49,7 +49,7 @@ public abstract class VineBushBlock extends SweetBerryBushBlock {
                 .noCollision()
                 .randomTicks()
                 .strength(0.2F)
-                .sound(SoundType.SWEET_BERRY_BUSH)
+                .sound(BlockSoundSets.SWEET_BERRY_BUSH)
                 .mapColor(MapColor.PLANT)
                 .ignitedByLava()
                 .pushReaction(PushReaction.POPPED)
@@ -86,13 +86,17 @@ public abstract class VineBushBlock extends SweetBerryBushBlock {
         } else if (i == 2) {
             int j = 1 + worldIn.getRandom().nextInt(4);
             popResource(worldIn, pos, new ItemStack(flowerItem.get(), j));
-            worldIn.playSound(null, pos, SoundEvents.GRASS_FALL, SoundSource.BLOCKS, 1.0F, 0.8F + worldIn.getRandom().nextFloat() * 0.4F);
+            SoundEvents.GRASS.fallSound().ifPresent(sound ->
+                    worldIn.playSound(null, pos, sound.value(), SoundSource.BLOCKS, 1.0F, 0.8F + worldIn.getRandom().nextFloat() * 0.4F)
+            );
             worldIn.setBlock(pos, state.setValue(AGE, Integer.valueOf(1)), 2);
             return InteractionResult.SUCCESS.withoutItem();
         } else if (i == 3) {
             int j = 1 + worldIn.getRandom().nextInt(3);
             popResource(worldIn, pos, new ItemStack(vineItem.get(), j));
-            worldIn.playSound(null, pos, SoundEvents.GRASS_FALL, SoundSource.BLOCKS, 1.0F, 0.8F + worldIn.getRandom().nextFloat() * 0.4F);
+            SoundEvents.GRASS.fallSound().ifPresent(sound ->
+                    worldIn.playSound(null, pos, sound.value(), SoundSource.BLOCKS, 1.0F, 0.8F + worldIn.getRandom().nextFloat() * 0.4F)
+            );
             worldIn.setBlock(pos, state.setValue(AGE, Integer.valueOf(2)), 2);
             return InteractionResult.SUCCESS.withoutItem();
         } else {

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [NeoForge 1.4.0 | Fabric 1.5.0 | Forge 1.8.0] - 2026-12-22
 
+### Changed
+- Ported to Minecraft 26.4.1.
+
+## [NeoForge 1.4.0 | Fabric 1.5.0 | Forge 1.8.0] - 2026-12-22
+
 ### Added
 - Added JEI integration on Fabric and NeoForge with vine harvesting info.
 
