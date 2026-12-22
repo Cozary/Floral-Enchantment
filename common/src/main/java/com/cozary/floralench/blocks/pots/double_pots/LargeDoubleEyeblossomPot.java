@@ -45,14 +45,12 @@ public class LargeDoubleEyeblossomPot extends LargePotBase {
     private final LargeDoubleEyeblossomPot.Type type;
 
     public LargeDoubleEyeblossomPot(LargeDoubleEyeblossomPot.Type type) {
-        super("large_double_closed_eyeblossom_pot");
+        super(type.open ? "large_double_open_eyeblossom_pot" : "large_double_closed_eyeblossom_pot");
         this.type = type;
-
     }
 
     public LargeDoubleEyeblossomPot(Boolean open) {
-        super("large_double_closed_eyeblossom_pot");
-        this.type = LargeDoubleEyeblossomPot.Type.fromBoolean(open);
+        this(LargeDoubleEyeblossomPot.Type.fromBoolean(open));
     }
 
     public MapCodec<? extends LargeDoubleEyeblossomPot> codec_() {
