@@ -376,5 +376,6 @@
   "item.floralench.large_golden_dandelion_pot": "Maceta grande de diente de león dorado",
   "item.floralench.large_double_golden_dandelion_pot": "Maceta grande de diente de león dorado doble",
   "item.floralench.golden_dandelion_basket": "Cesta de diente de león dorado",
-  "itemGroup.floralench": "Floral Enchantment"
+  "itemGroup.floralench": "Floral Enchantment",
+  "jei.floralench.vine_info": "Se obtiene haciendo clic derecho sobre un %s completamente crecido."
 }

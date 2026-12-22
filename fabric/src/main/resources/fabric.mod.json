@@ -19,7 +19,10 @@
     "main": [
       "com.cozary.floralench.FloralEnchantmentFabric"
     ],
-    "client": []
+    "client": [],
+    "jei_mod_plugin": [
+      "com.cozary.floralench.compat.FloralenchJeiPlugin"
+    ]
   },
   "mixins": [
     "${mod_id}.mixins.json",
